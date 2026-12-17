@@ -2,7 +2,6 @@
   "package-id" : "ch.fhir.ig.ch-ips",
   "version" : "2.0.1",
   "path" : "http://fhir.ch/ig/ch-ips/2.0.1",
-  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-ips",
   "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 2",
