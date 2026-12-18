@@ -2,10 +2,10 @@
   "package-id" : "ch.fhir.ig.ch-ips",
   "version" : "2.0.1",
   "path" : "http://fhir.ch/ig/ch-ips/2.0.1",
-  "mode" : "milestone",
+  "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 2",
-  "desc" : "HL7 Switzerland STU 2",
+  "desc" : "HL7 Switzerland STU 2 Technical Correction",
   "changes" : "changelog.html",
   "first" : false
 }
