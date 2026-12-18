@@ -32,7 +32,11 @@ When processing **non-Swiss IPS documents**, Swiss systems receiving IPS documen
 
 <br>
 
+<div markdown="1" class="stu-note">
+
 [Changelog](changelog.html) with significant changes, open and closed issues.
+
+</div>
 
 **Download**: You can download this implementation guide in the [npm package](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) format from [here](../package.tgz).
 
